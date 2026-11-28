@@ -56,5 +56,10 @@
       "prettier --write"
     ]
   },
-  "packageManager": "yarn@4.19.0"
+  "packageManager": "yarn@4.19.0",
+  "dependenciesMeta": {
+    "better-sqlite3": {
+      "built": true
+    }
+  }
 }
