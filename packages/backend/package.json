@@ -18,9 +18,9 @@
   "dependencies": {
     "@backstage-community/plugin-tech-insights-backend": "^3.1.0",
     "@backstage-community/plugin-tech-insights-backend-module-jsonfc": "^0.10.0",
-    "@backstage/backend-defaults": "^0.18.1",
+    "@backstage/backend-defaults": "^0.19.0",
     "@backstage/plugin-app-backend": "^0.5.19",
-    "@backstage/plugin-auth-backend": "^0.30.2",
+    "@backstage/plugin-auth-backend": "^0.31.0",
     "@backstage/plugin-auth-backend-module-github-provider": "^0.5.8",
     "@backstage/plugin-auth-backend-module-guest-provider": "^0.2.24",
     "@backstage/plugin-catalog-backend": "^4.0.2",
