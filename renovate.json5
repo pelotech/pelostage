@@ -5,10 +5,27 @@
   'pre-commit': {
     enabled: true,
   },
+  // beta, opt-in: https://docs.renovatebot.com/modules/manager/nix
+  nix: {
+    enabled: true,
+  },
   packageRules: [
     {
       matchPackageNames: ['*'],
       minimumReleaseAge: '7 days',
+    },
+    {
+      // flake-parts and treefmt-nix follow nixpkgs, so bump them together
+      matchManagers: ['nix'],
+      groupName: 'nix flake inputs',
+    },
+    {
+      matchManagers: ['github-actions'],
+      groupName: 'github actions',
+    },
+    {
+      matchManagers: ['pre-commit'],
+      groupName: 'pre-commit hooks',
     },
   ]
 }

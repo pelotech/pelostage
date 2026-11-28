@@ -116,7 +116,8 @@ this only after enabling them.
 
 - Renovate opens update PRs (after a 7-day minimum release age) and groups the
   Backstage packages together.
-- Dependabot updates `flake.lock`.
+- Renovate also groups the `flake.nix` inputs, the GitHub Actions and the
+  pre-commit hooks, one PR each. Its nix manager is in beta.
 - For Backstage upgrades, check the template changes with the
   [upgrade helper](https://backstage.github.io/upgrade-helper/) for the
   versions involved.
