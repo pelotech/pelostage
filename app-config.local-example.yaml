@@ -17,7 +17,6 @@ auth:
         signIn:
           $include: github-app-pelostage-local-credentials.yaml#signIn
 
-
 integrations:
   github:
     - host: github.com
@@ -42,7 +41,6 @@ catalog:
     githubOrg:
       id: production
       githubUrl: https://github.com/pelotech
-
 
 kubernetes:
   serviceLocatorMethod:

@@ -31,12 +31,12 @@ cluster if you need it.
 
 ### Configuration
 
-| File | Purpose |
-| --- | --- |
-| `app-config.yaml` | Base config, used everywhere |
-| `app-config.local.yaml` | Local overrides (gitignored), created from `app-config.local-example.yaml` by `yarn setup` |
-| `app-config.production.yaml` | Production overrides, values come from the environment |
-| `github-app-pelostage-local-credentials.enc.yaml` | sops-encrypted GitHub App credentials for local dev |
+| File                                              | Purpose                                                                                    |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| `app-config.yaml`                                 | Base config, used everywhere                                                               |
+| `app-config.local.yaml`                           | Local overrides (gitignored), created from `app-config.local-example.yaml` by `yarn setup` |
+| `app-config.production.yaml`                      | Production overrides, values come from the environment                                     |
+| `github-app-pelostage-local-credentials.enc.yaml` | sops-encrypted GitHub App credentials for local dev                                        |
 
 ### Frontend layout
 
@@ -76,6 +76,7 @@ CI runs `prek` on every pull request, and PR titles must be
 - [release-please](https://github.com/googleapis/release-please) keeps a release
   PR open; merging it tags `vX.Y.Z`, updates `CHANGELOG.md` and pushes the image
   with that tag.
+
 ### Deploying
 
 Every installation (pelotech's and each client's) uses the helm chart

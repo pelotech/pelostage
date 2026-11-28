@@ -1,6 +1,6 @@
 ---
 name: nix-devshell
-description: "install nix and export the dev shell PATH"
+description: 'install nix and export the dev shell PATH'
 inputs:
   gh-token:
     description: github token for nix downloads
