@@ -8,7 +8,9 @@ const renderLogo = (isOpen: boolean, branding?: Record<string, string>) =>
     <SidebarOpenStateProvider value={{ isOpen, setOpen: () => {} }}>
       <SidebarLogo />
     </SidebarOpenStateProvider>,
-    { config: { app: { title: 'Acme portal', ...(branding && { branding }) } } },
+    {
+      config: { app: { title: 'Acme portal', ...(branding && { branding }) } },
+    },
   );
 
 describe('SidebarLogo', () => {
