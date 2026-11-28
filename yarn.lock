@@ -27895,6 +27895,9 @@ __metadata:
     node-gyp: "npm:13.1.0"
     prettier: "npm:3.10.1"
     typescript: "npm:5.9.3"
+  dependenciesMeta:
+    better-sqlite3:
+      built: true
   languageName: unknown
   linkType: soft
 
