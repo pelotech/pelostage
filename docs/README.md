@@ -120,8 +120,10 @@ this only after enabling them.
   `@roadiehq`). Upgrade them together each month with
   `yarn backstage-cli versions:bump --pattern '@{backstage,backstage-community,roadiehq}/*'`,
   which also updates `backstage.json`.
-- Major updates to React, React Router and TypeScript wait for approval on the
-  Dependency Dashboard, because Backstage pins React 18 and React Router 6.
+- Major updates to React, React Router, TypeScript, jsdom and better-sqlite3
+  wait for approval on the Dependency Dashboard, because Backstage pins their
+  versions. Node majors wait too: the Node 26 image has no `yarn`, and the nix
+  dev shell must use the same Node version as the Docker image.
 - Renovate also groups the `flake.nix` inputs, the GitHub Actions and the
   pre-commit hooks, one PR each. Its nix manager is in beta.
 - For Backstage upgrades, check the template changes with the
