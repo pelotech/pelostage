@@ -15,7 +15,7 @@
 # Alternatively, there is also a multi-stage Dockerfile documented here:
 # https://backstage.io/docs/deployment/docker#multi-stage-build
 
-FROM node:24-trixie-slim
+FROM node:26-trixie-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5
 
 # libsqlite3-dev for better-sqlite3; python3-venv for the techdocs (mkdocs) generator
 RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
