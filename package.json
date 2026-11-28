@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "engines": {
-    "node": "22 || 24"
+    "node": "^24.15.0 || ^26.13.0"
   },
   "scripts": {
     "setup": "sops -d --output github-app-pelostage-local-credentials.yaml github-app-pelostage-local-credentials.enc.yaml && (test -f app-config.local.yaml || cp app-config.local-example.yaml app-config.local.yaml)",
@@ -31,8 +31,8 @@
     ]
   },
   "devDependencies": {
-    "@backstage/cli": "^0.36.7",
-    "@backstage/cli-defaults": "^0.1.7",
+    "@backstage/cli": "^0.36.8",
+    "@backstage/cli-defaults": "^0.1.8",
     "@jest/environment-jsdom-abstract": "^30.5.0",
     "@types/jest": "^30.0.0",
     "jest": "^30.5.0",
