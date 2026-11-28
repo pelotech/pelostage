@@ -6000,7 +6000,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jest/environment-jsdom-abstract@npm:^30.5.0":
+"@jest/environment-jsdom-abstract@npm:30.5.2":
   version: 30.5.2
   resolution: "@jest/environment-jsdom-abstract@npm:30.5.2"
   dependencies:
@@ -11322,7 +11322,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@testing-library/dom@npm:^10.0.0":
+"@testing-library/dom@npm:10.4.2, @testing-library/dom@npm:^10.0.0":
   version: 10.4.2
   resolution: "@testing-library/dom@npm:10.4.2"
   dependencies:
@@ -11338,7 +11338,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@testing-library/jest-dom@npm:^8.0.0":
+"@testing-library/jest-dom@npm:8.0.0":
   version: 8.0.0
   resolution: "@testing-library/jest-dom@npm:8.0.0"
   dependencies:
@@ -11358,7 +11358,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@testing-library/react@npm:^16.0.0, @testing-library/react@npm:^16.1.0":
+"@testing-library/react@npm:16.3.3, @testing-library/react@npm:^16.0.0":
   version: 16.3.3
   resolution: "@testing-library/react@npm:16.3.3"
   dependencies:
@@ -11756,7 +11756,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/jest@npm:^30.0.0":
+"@types/jest@npm:30.0.0":
   version: 30.0.0
   resolution: "@types/jest@npm:30.0.0"
   dependencies:
@@ -13254,9 +13254,9 @@ __metadata:
     "@material-ui/icons": "npm:^4.9.1"
     "@roadiehq/backstage-plugin-github-insights": "npm:^3.6.1"
     "@roadiehq/backstage-plugin-github-pull-requests": "npm:^3.9.1"
-    "@testing-library/dom": "npm:^10.0.0"
-    "@testing-library/jest-dom": "npm:^8.0.0"
-    "@testing-library/react": "npm:^16.1.0"
+    "@testing-library/dom": "npm:10.4.2"
+    "@testing-library/jest-dom": "npm:8.0.0"
+    "@testing-library/react": "npm:16.3.3"
     "@types/react": "npm:18.3.32"
     "@types/react-dom": "npm:19.3.0"
     react: "npm:^18.0.2"
@@ -21299,7 +21299,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jest@npm:^30.5.0":
+"jest@npm:30.5.2":
   version: 30.5.2
   resolution: "jest@npm:30.5.2"
   dependencies:
@@ -21458,7 +21458,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jsdom@npm:^27.1.0":
+"jsdom@npm:27.4.0":
   version: 27.4.0
   resolution: "jsdom@npm:27.4.0"
   dependencies:
@@ -24088,7 +24088,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-gyp@npm:^13.0.0, node-gyp@npm:latest":
+"node-gyp@npm:13.1.0, node-gyp@npm:latest":
   version: 13.1.0
   resolution: "node-gyp@npm:13.1.0"
   dependencies:
@@ -25915,7 +25915,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:^3.0.0":
+"prettier@npm:3.10.1":
   version: 3.10.1
   resolution: "prettier@npm:3.10.1"
   bin:
@@ -27888,13 +27888,13 @@ __metadata:
   dependencies:
     "@backstage/cli": "npm:^0.36.8"
     "@backstage/cli-defaults": "npm:^0.1.8"
-    "@jest/environment-jsdom-abstract": "npm:^30.5.0"
-    "@types/jest": "npm:^30.0.0"
-    jest: "npm:^30.5.0"
-    jsdom: "npm:^27.1.0"
-    node-gyp: "npm:^13.0.0"
-    prettier: "npm:^3.0.0"
-    typescript: "npm:~5.9.0"
+    "@jest/environment-jsdom-abstract": "npm:30.5.2"
+    "@types/jest": "npm:30.0.0"
+    jest: "npm:30.5.2"
+    jsdom: "npm:27.4.0"
+    node-gyp: "npm:13.1.0"
+    prettier: "npm:3.10.1"
+    typescript: "npm:5.9.3"
   languageName: unknown
   linkType: soft
 
@@ -30217,6 +30217,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"typescript@npm:5.9.3, typescript@npm:^5.9.3":
+  version: 5.9.3
+  resolution: "typescript@npm:5.9.3"
+  bin:
+    tsc: bin/tsc
+    tsserver: bin/tsserver
+  checksum: 10c0/6bd7552ce39f97e711db5aa048f6f9995b53f1c52f7d8667c1abdc1700c68a76a308f579cd309ce6b53646deb4e9a1be7c813a93baaf0a28ccd536a30270e1c5
+  languageName: node
+  linkType: hard
+
 "typescript@npm:>=5.9 <7":
   version: 6.0.3
   resolution: "typescript@npm:6.0.3"
@@ -30227,13 +30237,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript@npm:^5.9.3, typescript@npm:~5.9.0":
+"typescript@patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>, typescript@patch:typescript@npm%3A^5.9.3#optional!builtin<compat/typescript>":
   version: 5.9.3
-  resolution: "typescript@npm:5.9.3"
+  resolution: "typescript@patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"
   bin:
     tsc: bin/tsc
     tsserver: bin/tsserver
-  checksum: 10c0/6bd7552ce39f97e711db5aa048f6f9995b53f1c52f7d8667c1abdc1700c68a76a308f579cd309ce6b53646deb4e9a1be7c813a93baaf0a28ccd536a30270e1c5
+  checksum: 10c0/ad09fdf7a756814dce65bc60c1657b40d44451346858eea230e10f2e95a289d9183b6e32e5c11e95acc0ccc214b4f36289dcad4bf1886b0adb84d711d336a430
   languageName: node
   linkType: hard
 
@@ -30244,16 +30254,6 @@ __metadata:
     tsc: bin/tsc
     tsserver: bin/tsserver
   checksum: 10c0/2f25c74e65663c248fa1ade2b8459d9ce5372ff9dad07067310f132966ebec1d93f6c42f0baf77a6b6a7a91460463f708e6887013aaade22111037457c6b25df
-  languageName: node
-  linkType: hard
-
-"typescript@patch:typescript@npm%3A^5.9.3#optional!builtin<compat/typescript>, typescript@patch:typescript@npm%3A~5.9.0#optional!builtin<compat/typescript>":
-  version: 5.9.3
-  resolution: "typescript@patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"
-  bin:
-    tsc: bin/tsc
-    tsserver: bin/tsserver
-  checksum: 10c0/ad09fdf7a756814dce65bc60c1657b40d44451346858eea230e10f2e95a289d9183b6e32e5c11e95acc0ccc214b4f36289dcad4bf1886b0adb84d711d336a430
   languageName: node
   linkType: hard
 
