@@ -114,8 +114,13 @@ this only after enabling them.
 
 ## Dependencies
 
-- Renovate opens update PRs (after a 7-day minimum release age) and groups the
-  Backstage packages together.
+- Renovate opens update PRs (after a 7-day minimum release age).
+- Renovate skips the Backstage packages (`@backstage`, `@backstage-community`,
+  `@roadiehq`). Upgrade them together each month with
+  `yarn backstage-cli versions:bump --pattern '@{backstage,backstage-community,roadiehq}/*'`,
+  which also updates `backstage.json`.
+- Major updates to React, React Router and TypeScript wait for approval on the
+  Dependency Dashboard, because Backstage pins React 18 and React Router 6.
 - Renovate also groups the `flake.nix` inputs, the GitHub Actions and the
   pre-commit hooks, one PR each. Its nix manager is in beta.
 - For Backstage upgrades, check the template changes with the

@@ -27,5 +27,22 @@
       matchManagers: ['pre-commit'],
       groupName: 'pre-commit hooks',
     },
+    {
+      // moved together by `backstage-cli versions:bump`, which also updates backstage.json
+      matchPackageNames: ['@backstage/**', '@backstage-community/**', '@roadiehq/**'],
+      enabled: false,
+    },
+    {
+      // Backstage still depends on MUI v4
+      matchPackageNames: ['@material-ui/core', '@material-ui/icons'],
+      matchUpdateTypes: ['replacement'],
+      enabled: false,
+    },
+    {
+      // Backstage requires react ^18 and react-router-dom ^6; approve from the dashboard once it moves
+      matchPackageNames: ['react', 'react-dom', '@types/react', '@types/react-dom', 'react-router', 'react-router-dom', 'typescript'],
+      matchUpdateTypes: ['major'],
+      dependencyDashboardApproval: true,
+    },
   ]
 }
