@@ -41,7 +41,9 @@
       enabled: false,
     },
     {
-      // Backstage requires react ^18 and react-router-dom ^6; approve from the dashboard once it moves
+      // Backstage pins these (react ^18, react-router-dom ^6, jsdom ^27, better-sqlite3 ^12);
+      // node: the node 26 image has no yarn/corepack, and the nix devshell must match the image.
+      // Approve from the dashboard once Backstage or the image catches up.
       matchPackageNames: [
         'react',
         'react-dom',
@@ -50,6 +52,9 @@
         'react-router',
         'react-router-dom',
         'typescript',
+        'jsdom',
+        'better-sqlite3',
+        'node',
       ],
       matchUpdateTypes: ['major'],
       dependencyDashboardApproval: true,
