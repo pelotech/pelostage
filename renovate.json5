@@ -1,7 +1,5 @@
 {
-  extends: [
-    'config:best-practices'
-  ],
+  extends: ['config:best-practices'],
   'pre-commit': {
     enabled: true,
   },
@@ -29,7 +27,11 @@
     },
     {
       // moved together by `backstage-cli versions:bump`, which also updates backstage.json
-      matchPackageNames: ['@backstage/**', '@backstage-community/**', '@roadiehq/**'],
+      matchPackageNames: [
+        '@backstage/**',
+        '@backstage-community/**',
+        '@roadiehq/**',
+      ],
       enabled: false,
     },
     {
@@ -40,9 +42,17 @@
     },
     {
       // Backstage requires react ^18 and react-router-dom ^6; approve from the dashboard once it moves
-      matchPackageNames: ['react', 'react-dom', '@types/react', '@types/react-dom', 'react-router', 'react-router-dom', 'typescript'],
+      matchPackageNames: [
+        'react',
+        'react-dom',
+        '@types/react',
+        '@types/react-dom',
+        'react-router',
+        'react-router-dom',
+        'typescript',
+      ],
       matchUpdateTypes: ['major'],
       dependencyDashboardApproval: true,
     },
-  ]
+  ],
 }
